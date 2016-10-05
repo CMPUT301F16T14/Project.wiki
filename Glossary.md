@@ -1,0 +1,1 @@
+Define special terminology in the application domain
