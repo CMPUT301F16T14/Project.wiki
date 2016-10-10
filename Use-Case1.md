@@ -11,7 +11,7 @@ Postcondition: Request order was placed
 Basic Flow:  
 1. Rider clicks on "Request" from the main menu  
 2. System returns the interface of the request with a map  
-3. Owner clicks on the top right corner and choose "Add locations" 
+3. Owner clicks on the top right corner and choose "Add locations"   
 4. System returns the interface of adding two locations  
 5. Rider clicks "save"  
 6. System saves information and shows "searching for rides"  
