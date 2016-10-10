@@ -21,13 +21,13 @@ x.1 system displays in the screen--"Please choose a valid location".
 x If no rides available right now  
 x.2 system displays two choice, either wait for rides coming or cancel request
 
-#UC 01.02.01
-#UC 01.03.01
-#UC 01.04.01
-#UC 01.05.01
-#UC 01.06.01
-#UC 01.07.01
-#UC 01.08.01
+##UC 01.02.01
+##UC 01.03.01
+##UC 01.04.01
+##UC 01.05.01
+##UC 01.06.01
+##UC 01.07.01
+##UC 01.08.01
 
 
 
