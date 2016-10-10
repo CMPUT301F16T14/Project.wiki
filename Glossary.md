@@ -5,12 +5,28 @@ The name of our Android application. This application is designed for those peop
 A driver is the person who can search for recent car request and browse for nearby requests and accept ride requests that they are willing to fulfil. Each driver should has his or her own car, and specific car information(like color, type, capacity, etc) and personal contact information.  
 
 ##Rider
-A rider is the person who are able to post requests for rides. Riders will describe the start and end of their ride and can have estimate of fair fare to drivers. A rider also have contact information displayed for drivers to reach.  
+A rider is the person who are able to post requests for rides. Riders will describe the start and end of their ride and can have estimate of fair fare to drivers. A rider also have contact information displayed for drivers to reach. Riders are allowed to choose drivers from a lost of acceptances. 
 
-##Request  
+##Request
 A request is a detailed information sent by riders. A request should contain some basic information about the ride, for example, the two locations. After accepting the request, the driver should see the contact information about the rider, so does the rider.  
 
 ##Status  
 A status represents the current progress of a request that a driver or a rider involves in. It can be whether the request has been accepted or the up-to-date distance between driver and rider and so on.  
 
 ##User profile  
+A user profile is a clearly display of personal information including a unique username and contact information. It can only be viewed when a ride request is accepted, that is only the matched driver and rider can view the profile each other.  
+
+##Username  
+A unique textural name given by rider or driver when log in.  
+
+##Payment  
+The suggested amount of money a rider willing to pay for the driver. When requesting a ride, riders should provide an estimate of fair fare to the driver.  
+
+##Cancel(requests)  
+The action that a rider do not want the ride any more and delete it.  
+
+##Searching  
+This is a process where a driver is looking for requests by geo-locations or keywords.  
+
+##Accepting  
+
