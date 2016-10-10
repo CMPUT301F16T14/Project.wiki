@@ -1,21 +1,21 @@
 ##UC 01.01.01 
-Use case Name: RequestRides  
-Use case label: UC01.01.01  
-Use Story: US01.01.01  
-Test case: testRequest()   
-Participating actor: rider  
-Goal: Rider be able to request rides between two locations  
-Trigger:   
-Precondition: Rider needs to know the address of the two locations  
-Postcondition: Request order was placed  
-Basic Flow:  
+**Use case Name**: RequestRides  
+**Use case label**: UC01.01.01  
+**Use Story**: US01.01.01  
+**Test case**: testRequest()   
+**Participating actor**: rider  
+**Goal**: Rider be able to request rides between two locations  
+**Trigger**:   
+**Precondition**: Rider needs to know the address of the two locations  
+**Postcondition**: Request order was placed  
+**Basic Flow**:  
 1. Rider clicks on "Request" from the main menu  
 2. System returns the interface of the request with a map  
 3. Owner clicks on the top right corner and choose "Add locations"   
 4. System returns the interface of adding two locations  
 5. Rider clicks "save"  
 6. System saves information and shows "searching for rides"  
-Exception:  
+**Exception**:  
 x If owner enters invalid locations  
 x.1 system displays in the screen--"Please choose a valid location".  
 x If no rides available right now  
