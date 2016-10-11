@@ -125,16 +125,16 @@ UC 01.01.01: RequestRides
 **Precondition**: Rider's request has at least one available acceptance  
 **Postcondition**: On success, the rider accepts only one offer  
 **Basic Flow**:  
-1. The system lists available acceptances, prompting for a selection
-2. Rider browses and selects an offer
-3. The system confirms the acceptance
+1. The system lists available acceptances, prompting for a selection  
+2. Rider browses and selects an offer  
+3. The system confirms the acceptance  
 **Exception**:  
-1. If there are no available acceptances
-1.1 System displays an error
+1. If there are no available acceptances  
+1.1 System displays an error  
 1.2 ConfirmDriverAcceptance function exit  
-3. If the driver is no longer available
-3.1 System displays an error
-3.2 System returns to step 1
+3. If the driver is no longer available  
+3.1 System displays an error  
+3.2 System returns to step 1  
 
 
 ***
