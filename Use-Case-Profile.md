@@ -1,6 +1,5 @@
-##UC 03.01.01  
+##UC-P01  
 **Use case Name**: CreateProfile  
-**Use case label**: UC03.01.01  
 **User Story**: US03.01.01  
 **Test case**: testCreateProfile()   
 **Participating actor**: User  
@@ -20,9 +19,8 @@
 3.2.1 System displays an error  
 3.2.2 System returns to step 1  
 
-##UC 03.02.01  
+##UC-P02  
 **Use case Name**: EditProfile  
-**Use case label**: UC03.02.01  
 **User Story**: US03.02.01  
 **Test case**: testEditProfile()  
 **Participating actor**: User  
@@ -37,11 +35,10 @@
 **Exception**:  
 Same as the exception in the UC03.01.01: CreateProfile  
 **Includes**:  
-UC03.01.01: CreateProfile  
+UC-P01: CreateProfile  
 
-##UC 03.03.01   
+##UC-P03    
 **Use case Name**: ViewProfile  
-**Use case label**: UC03.03.01  
 **User Story**: US03.03.01  
 **Test case**: testViewProfile()   
 **Participating actor**: User  
