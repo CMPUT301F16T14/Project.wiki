@@ -6,8 +6,8 @@
 **Participating actor**: User (rider or driver)  
 **Goal**: User can see the status of a request which he involved in  
 **Trigger**: User chooses the status option  
-**Precondition**: User involves in at least a request
-**Postcondition**: On success, status displayed
+**Precondition**: User involves in at least a request 
+**Postcondition**: On success, status displayed  
 **Basic Flow**:  
 1. System lists all the requests of the user, prompting for a selection  
 2. User browses and selects a request where he wants to check status    
