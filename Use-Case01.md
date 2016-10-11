@@ -9,7 +9,7 @@
 **Precondition**: Rider needs to know the address of the two locations  
 **Postcondition**: Request order was placed  
 **Basic Flow**:  
-1. The system prompts the user to describe the start and end locations  
+1. The system prompts the user to submit a start and end locations  
 2. Rider submits the two locations  
 3. System checks whether the two locations are valid   
 4. System places the request on the request list  
@@ -49,7 +49,7 @@
 **Postcondition**: The target requests are canceled  
 **Basic Flow**:  
 1. System prompts for a selection  
-2. Rider browers and selects requests he wants to cancel
+2. Rider browses and selects requests he wants to cancel
 3. System deletes the target requests from requests list  
 **Exception**:  
 Null  
@@ -64,7 +64,7 @@ UC 01.02.01: ShowCurrentRequests
 **Test case**: testContactDriver()   
 **Participating actor**: rider  
 **Goal**: Rider is able to contact the driver who accepted a request    
-**Trigger**: Rider chooses the contact driver opinion  
+**Trigger**: Rider chooses the contact driver option  
 **Precondition**: Rider's requests has been accepted by a driver **AND** and the driver has email or phone information in his profile  
 **Postcondition**: On success, Rider reaches the driver he wants to contact  
 **Basic Flow**:  
@@ -73,14 +73,68 @@ UC 01.02.01: ShowCurrentRequests
 **Exception**:  
 1 If there is no contact information of the driver  
 1.1 System displays an error
-1.2 ContactDriver activity exit
+1.2 ContactDriver function exit
 
 ##UC 01.06.01
+**Use case Name**: EstimateFare  
+**Use case label**: UC01.06.01  
+**User Story**: US01.06.01  
+**Test case**: testEstimateFare()   
+**Participating actor**: rider  
+**Goal**: Rider is able to get an estimate of a fair fare of a request   
+**Trigger**: Rider chooses the estimate option  
+**Precondition**: The system has a start and an end to estimate  
+**Postcondition**: On success, estimated fare displayed  
+**Basic Flow**:  
+1. The system calculates a fair fare  
+2. The system displays the fare  
+**Exception**:  
+1 If the start and end are located in the same place, fare equals to zero  
+1.1 System displays an error message  
+1.2 EstimateFare function exit  
+
 ##UC 01.07.01
+**Use case Name**: ConfirmCompletion  
+**Use case label**: UC01.07.01  
+**User Story**: US01.07.01  
+**Test case**: testConfirmCompletion()   
+**Participating actor**: rider  
+**Goal**: Rider is able to confirm the completion of a request and enable payment  
+**Trigger**: Rider chooses the confirm option  
+**Precondition**: Rider has a request in progress    
+**Postcondition**: On success, the completion of a request has been confirmed, payment is paid  
+**Basic Flow**:  
+1. System set the status of the request to "completed", and prompts the rider to choose a payment option  
+2. Rider browses and selects a payment option  
+3. System completes the payment  
+**Exception**:  
+3 The rider has insufficient funds
+3.1 System displays an error
+3.2 System returns to step 2
+**Includes**:  
+UC 01.01.01: RequestRides
+
 ##UC 01.08.01
-
-
-
+**Use case Name**: ConfirmDriverAcceptance  
+**Use case label**: UC01.08.01  
+**User Story**: US01.08.01  
+**Test case**: testConfirmDriverAcceptance()   
+**Participating actor**: rider  
+**Goal**: Rider is able to choose from a list of acceptances   
+**Trigger**: Rider chooses the accept option  
+**Precondition**: Rider's request has at least one available acceptance  
+**Postcondition**: On success, the rider accepts only one offer  
+**Basic Flow**:  
+1. The system lists available acceptances, prompting for a selection
+2. Rider browses and selects an offer
+3. The system confirms the acceptance
+**Exception**:  
+1. If there are no available acceptances
+1.1 System displays an error
+1.2 ConfirmDriverAcceptance function exit  
+3. If the driver is no longer available
+3.1 System displays an error
+3.2 System returns to step 1
 
 
 ***
