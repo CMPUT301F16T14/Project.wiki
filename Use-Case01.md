@@ -16,7 +16,7 @@
 **Exception**:  
 3 If owner enters invalid locations  
 3.1 System displays an error message  
-3.2 System return to step 1
+3.2 System return to step 1  
 
 ##UC 01.02.01
 **Use case Name**: ShowCurrentRequests  
@@ -33,11 +33,11 @@
 2. System lists the current requests  
 **Exception**:  
 1 If rider has not opened any request  
-1.1 System displays a list empty message
+1.1 System displays a list empty message  
 
-##UC 01.03.01
+##UC 01.03.01  
 
-##UC 01.04.01
+##UC 01.04.01  
 **Use case Name**: CancelRequest  
 **Use case label**: UC01.04.01  
 **User Story**: US01.04.01  
@@ -49,7 +49,7 @@
 **Postcondition**: The target requests are canceled  
 **Basic Flow**:  
 1. System prompts for a selection  
-2. Rider browses and selects requests he wants to cancel
+2. Rider browses and selects requests he wants to cancel  
 3. System deletes the target requests from requests list  
 **Exception**:  
 Null  
@@ -72,10 +72,10 @@ UC 01.02.01: ShowCurrentRequests
 2. Rider browses and selects a way to contact  
 **Exception**:  
 1 If there is no contact information of the driver  
-1.1 System displays an error
-1.2 ContactDriver function exit
+1.1 System displays an error  
+1.2 ContactDriver function exit  
 
-##UC 01.06.01
+##UC 01.06.01  
 **Use case Name**: EstimateFare  
 **Use case label**: UC01.06.01  
 **User Story**: US01.06.01  
@@ -93,7 +93,7 @@ UC 01.02.01: ShowCurrentRequests
 1.1 System displays an error message  
 1.2 EstimateFare function exit  
 
-##UC 01.07.01
+##UC 01.07.01  
 **Use case Name**: ConfirmCompletion  
 **Use case label**: UC01.07.01  
 **User Story**: US01.07.01  
@@ -112,7 +112,7 @@ UC 01.02.01: ShowCurrentRequests
 3.1 System displays an error  
 3.2 System returns to step 2  
 **Includes**:  
-UC 01.01.01: RequestRides
+UC 01.01.01: RequestRides  
 
 ##UC 01.08.01
 **Use case Name**: ConfirmDriverAcceptance  
