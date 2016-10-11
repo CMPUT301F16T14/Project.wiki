@@ -16,7 +16,6 @@ Null
 **Includes**:  
 UC-L01: LogIn  
 
---------------------------------------------
 ##UC-SE01-A  
 **Use case Name**: SearchRequestsByGeo  
 **User Story**: US04.01.01  
@@ -36,8 +35,6 @@ UC-L01: LogIn
 3.2 System returns to step 1  
 **Includes**:  
 UC-L01: LogIn  
-
---------------------------------------------------
 
 ##UC-SE01-B  
 **Use case Name**: SearchRequestsByKeyword  
