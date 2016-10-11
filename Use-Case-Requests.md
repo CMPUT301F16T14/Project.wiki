@@ -1,6 +1,5 @@
-##UC 01.01.01 
+##UC-R01
 **Use case Name**: RequestRides  
-**Use case label**: UC01.01.01  
 **User Story**: US01.01.01  
 **Test case**: testRequest()   
 **Participating actor**: rider  
@@ -18,9 +17,8 @@
 3.1 System displays an error message  
 3.2 System return to step 1  
 
-##UC 01.02.01
+##UC-R02
 **Use case Name**: ShowCurrentRequests  
-**Use case label**: UC01.02.01  
 **User Story**: US01.02.01  
 **Test case**: testShowCurrentRequests()   
 **Participating actor**: rider  
@@ -37,9 +35,8 @@
 
 ##UC 01.03.01  
 
-##UC 01.04.01  
+##UC-R04 
 **Use case Name**: CancelRequest  
-**Use case label**: UC01.04.01  
 **User Story**: US01.04.01  
 **Test case**: testCancelRequest()   
 **Participating actor**: rider  
@@ -54,12 +51,11 @@
 **Exception**:  
 Null  
 **Includes**:  
-UC 01.02.01: ShowCurrentRequests  
+UC-R02: ShowCurrentRequests  
 
 
-##UC 01.05.01
+##UC-R05
 **Use case Name**: ContactDriver  
-**Use case label**: UC01.05.01  
 **User Story**: US01.05.01  
 **Test case**: testContactDriver()   
 **Participating actor**: rider  
@@ -75,9 +71,8 @@ UC 01.02.01: ShowCurrentRequests
 1.1 System displays an error  
 1.2 ContactDriver function exit  
 
-##UC 01.06.01  
-**Use case Name**: EstimateFare  
-**Use case label**: UC01.06.01  
+##UC-R06
+**Use case Name**: EstimateFare   
 **User Story**: US01.06.01  
 **Test case**: testEstimateFare()   
 **Participating actor**: rider  
@@ -93,9 +88,8 @@ UC 01.02.01: ShowCurrentRequests
 1.1 System displays an error message  
 1.2 EstimateFare function exit  
 
-##UC 01.07.01  
+##UC-R07
 **Use case Name**: ConfirmCompletion  
-**Use case label**: UC01.07.01  
 **User Story**: US01.07.01  
 **Test case**: testConfirmCompletion()   
 **Participating actor**: rider  
@@ -112,11 +106,10 @@ UC 01.02.01: ShowCurrentRequests
 3.1 System displays an error  
 3.2 System returns to step 2  
 **Includes**:  
-UC 01.01.01: RequestRides  
+UC-R01: RequestRides  
 
-##UC 01.08.01
+##UC-R08
 **Use case Name**: ConfirmDriverAcceptance  
-**Use case label**: UC01.08.01  
 **User Story**: US01.08.01  
 **Test case**: testConfirmDriverAcceptance()   
 **Participating actor**: rider  
