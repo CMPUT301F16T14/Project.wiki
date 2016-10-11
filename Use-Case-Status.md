@@ -1,6 +1,5 @@
-#UC 02.01.01
+##UC-ST01
 **Use case Name**: DisplayRequestStatus  
-**Use case label**: UC02.01.01  
 **User Story**: US02.01.01  
 **Test case**: testDisplayRequestStatus()   
 **Participating actor**: User (rider or driver)  
