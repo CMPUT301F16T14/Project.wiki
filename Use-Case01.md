@@ -108,9 +108,9 @@ UC 01.02.01: ShowCurrentRequests
 2. Rider browses and selects a payment option  
 3. System completes the payment  
 **Exception**:  
-3 The rider has insufficient funds
-3.1 System displays an error
-3.2 System returns to step 2
+3 The rider has insufficient funds  
+3.1 System displays an error  
+3.2 System returns to step 2  
 **Includes**:  
 UC 01.01.01: RequestRides
 
