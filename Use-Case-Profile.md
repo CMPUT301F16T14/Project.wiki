@@ -5,7 +5,7 @@
 **Participating actor**: User  
 **Goal**: User can create a profile  
 **Trigger**: User first sign up an account  
-**Precondition**: User must has a username and contact information    
+**Precondition**: User must has a username and contact information **AND** System is online  
 **Postcondition**: User's profile was created  
 **Basic Flow**:  
 1. The system prompts the user to submit an username and contact information  
@@ -28,7 +28,7 @@ UC-SI01: SignUp
 **Participating actor**: User  
 **Goal**: User can edit a profile  
 **Trigger**: User chooses the edit option  
-**Precondition**: User has a profile **AND** User has a contact information he/she wants to change  
+**Precondition**: User has a profile **AND** User has a contact information he/she wants to change  **AND** User has signed in  **AND** System is online  
 **Postcondition**: User's profile was edited  
 **Basic Flow**:  
 1. The system prompts the user to submit a new contact information  
@@ -46,7 +46,7 @@ UC-P01: CreateProfile
 **Participating actor**: User  
 **Goal**: User can view a profile  
 **Trigger**: User chooses a username presented for a thing  
-**Precondition**: there is a username displayed on the screen  
+**Precondition**: there is a username displayed on the screen  **AND** User has signed in  **AND** System is online  
 **Postcondition**: On success, User's profile was displayed  
 **Basic Flow**:  
 1. The system displays the profile details  
