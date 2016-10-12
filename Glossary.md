@@ -1,4 +1,4 @@
-##Name of our app(subject to change)
+##Beep (subject to change)
 The name of our Android application. This application is designed for those people who have cars, thus willing to provide a ride when they are free. And for those people who need a ride to go to somewhere for convenient. One person can be both a rider and a driver, but maybe not at the same time. This application will help people make some extra money at their leisure time, also provides simple transportation.  
 
 ##Driver
