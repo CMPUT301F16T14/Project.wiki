@@ -1,26 +1,26 @@
 ##UC-A01
 **Use case Name**: AcceptRequest  
-**User Story**: US05.01.01  US01.03.01
+**User Story**: US05.01.01  US01.03.01  
 **Test case**: testAcceptRequest()   
 **Participating actor**: Driver  
 **Goal**: Driver can accept a request he agrees with  
 **Trigger**: Driver chooses the accept option  
-**Precondition**: There are requests in list requested by rider
-**Postcondition**: On success, request accepted, status of the request changes to "Accepted"    
+**Precondition**: There are requests in list requested by rider  
+**Postcondition**: On success, request accepted, status of the request changes to "Accepted"  
 **Basic Flow**:  
 1. System sets the target request's status to "Accepted"  
-2. System notifies the Rider that his/her request has been accepted
+2. System notifies the Rider that his/her request has been accepted  
 **Exception**:  
 1 If the request is canceled by the Rider  
-1.1 System displays an error
-1.2 AcceptRequest function exits
-**Includes**
-UC-SE01: SearchRequests
+1.1 System displays an error  
+1.2 AcceptRequest function exits  
+**Includes**:  
+UC-SE01: SearchRequests  
 
 
-##UC-A02
+##UC-A02  
 **Use case Name**: AcceptPayment  
-**User Story**: US05.01.01
+**User Story**: US05.01.01   
 **Test case**: testAcceptPayment()   
 **Participating actor**: Driver  
 **Goal**: Driver can accept the offered payment upon completion  
@@ -28,34 +28,34 @@ UC-SE01: SearchRequests
 **Precondition**: The Rider has confirmed completion of a request and enable payment  
 **Postcondition**: On success, transaction completed  
 **Basic Flow**:  
-1. System completes the request
-2. System finishs he transaction
+1. System completes the request  
+2. System finishs he transaction  
 **Exception**:  
 2 If an error occurs during the transaction  
 2.1 System displays an error  
 2.2 Waiting Rider and Driver to do further actions  
-**Includes**
+**Includes**:  
 UC-R07: ConfirmCompletion
 
-##UC-A03
+##UC-A03  
 **Use case Name**: ViewPendingRequest  
 **User Story**: US05.02.01  
 **Test case**: testViewPendingRequest()   
 **Participating actor**: Driver  
 **Goal**: Driver can view a list of accepted requests that are pending, with its description and locations  
 **Trigger**: Driver chooses to view the pending requests  
-**Precondition**: There are requests in list accepted by Driver which are still in pending
+**Precondition**: There are requests in list accepted by Driver which are still in pending  
 **Postcondition**: On success, pending request list displayed and Driver sees the detailed information  
 **Basic Flow**:  
-1. System lists matching requests, prompting for a selection
+1. System lists matching requests, prompting for a selection  
 2. Driver browses and selects a request  
 3. System displays its detailed information (locations, Rider, status and so on)  
 **Exception**:  
 3 If the request has been completed by the Rider  
-3.1 System displays an error
-3.2 ViewPendingRequest function exits
+3.1 System displays an error  
+3.2 ViewPendingRequest function exits  
 
-##UC-A04
+##UC-A04  
 **Use case Name**: ViewAcceptanceStatus  
 **User Story**: US05.03.01  
 **Test case**: testViewAcceptanceStatus()   
