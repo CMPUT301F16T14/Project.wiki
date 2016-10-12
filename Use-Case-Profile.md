@@ -18,6 +18,8 @@
 3.2 If the phone number is non-numeric  
 3.2.1 System displays an error  
 3.2.2 System returns to step 1  
+**Include**:  
+UC-SI01: SignUp  
 
 ##UC-P02  
 **Use case Name**: EditProfile  
