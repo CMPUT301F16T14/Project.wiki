@@ -1,4 +1,27 @@
-##UC 
-##UC 08.02.01
-##UC 08.03.01
-##UC 08.04.01
+##UC-OB01
+**Use case Name**: ViewAcceptanceHistory 
+**User Story**: US08.01.01  
+**Test case**: testViewAcceptanceHistory()   
+**Participating actor**: Driver  
+**Goal**: Driver can view acceptance histories 
+**Trigger**: Driver chooses the acceptance history option  
+**Precondition**: There are requests in list accepted by Driver  
+**Postcondition**: On success, acceptance histories displayed  
+**Basic Flow**:  
+1. System scans all requests and lists acceptance histories of the Driver
+**Exception**:  
+Null   
+
+##UC-OB02
+**Use case Name**: ViewRequestHistory 
+**User Story**: US08.02.01  
+**Test case**: testViewRequestHistory()   
+**Participating actor**: Rider  
+**Goal**: Rider can view request histories 
+**Trigger**: Rider chooses the request history option  
+**Precondition**: There are requests in list made by Rider  
+**Postcondition**: On success, request histories displayed  
+**Basic Flow**:  
+1. System scans all requests and lists request histories made by the Rider
+**Exception**:  
+Null  
