@@ -1,6 +1,6 @@
 ##UC-R01
 **Use case Name**: RequestRides  
-**User Story**: US01.01.01  US08.03.01
+**User Story**: US01.01.01  US08.03.01  
 **Test case**: testRequest()   
 **Participating actor**: rider  
 **Goal**: Rider is able to request rides between two locations  
