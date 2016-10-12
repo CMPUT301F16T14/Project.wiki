@@ -1,9 +1,9 @@
 ##UC-OB01
-**Use case Name**: ViewAcceptanceHistory 
+**Use case Name**: ViewAcceptanceHistory  
 **User Story**: US08.01.01  
-**Test case**: testViewAcceptanceHistory()   
+**Test case**: testViewAcceptanceHistory()  
 **Participating actor**: Driver  
-**Goal**: Driver can view acceptance histories 
+**Goal**: Driver can view acceptance histories  
 **Trigger**: Driver chooses the acceptance history option  
 **Precondition**: There are requests in list accepted by Driver  
 **Postcondition**: On success, acceptance histories displayed  
