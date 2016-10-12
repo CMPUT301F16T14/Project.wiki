@@ -1,6 +1,6 @@
 ##UC-A01
 **Use case Name**: AcceptRequest  
-**User Story**: US05.01.01  US01.03.01  US08.04.01
+**User Story**: US05.01.01  US01.03.01  US08.04.01  
 **Test case**: testAcceptRequest()   
 **Participating actor**: Driver  
 **Goal**: Driver can accept a request he agrees with  
