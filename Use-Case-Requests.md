@@ -5,7 +5,7 @@
 **Participating actor**: rider  
 **Goal**: Rider is able to request rides between two locations on map  
 **Trigger**: Rider chooses the request option  
-**Precondition**: Rider needs to know the address of the two locations  
+**Precondition**: Rider needs to know the address of the two locations **AND** Rider has signed in  
 **Postcondition**: Request order was placed  
 **Basic Flow**:  
 1. The system prompts the user to pick a start and end locations  
@@ -27,7 +27,7 @@
 **Participating actor**: rider  
 **Goal**: Rider sees the current requests  
 **Trigger**: Rider chooses to see the current requests which he has opened  
-**Precondition**: Null  
+**Precondition**: Rider has signed in **AND** System is online  
 **Postcondition**: On success, current requests displayed  
 **Basic Flow**:  
 1. System looks up the current requests list on the storage  
@@ -43,7 +43,7 @@
 **Participating actor**: rider  
 **Goal**: Rider is able to cancel requests  
 **Trigger**: Rider chooses the cancel requests option  
-**Precondition**: Rider needs to know which requests he wants to cancel **AND** the user's app is in the current requests activity  
+**Precondition**: Rider needs to know which requests he wants to cancel **AND** the user's app is in the current requests activity **AND** Rider has signed in **AND** System is online  
 **Postcondition**: The target requests are canceled  
 **Basic Flow**:  
 1. System prompts for a selection  
@@ -62,7 +62,7 @@ UC-R02: ShowCurrentRequests
 **Participating actor**: rider  
 **Goal**: Rider is able to contact the driver who accepted a request    
 **Trigger**: Rider chooses the contact driver option  
-**Precondition**: Rider's requests has been accepted by a driver **AND** and the driver has email or phone information in his profile  
+**Precondition**: Rider's requests has been accepted by a driver **AND** and the driver has email or phone information in his profile **AND** Rider has signed in **AND** System is online  
 **Postcondition**: On success, Rider reaches the driver he wants to contact  
 **Basic Flow**:  
 1. The system displays email address and phone number (if exists) of the driver, prompting for a selection  
@@ -79,7 +79,7 @@ UC-R02: ShowCurrentRequests
 **Participating actor**: rider  
 **Goal**: Rider is able to get an estimate of a fair fare of a request   
 **Trigger**: Rider chooses the estimate option  
-**Precondition**: The system has a start and an end to estimate  
+**Precondition**: The system has a start and an end to estimate **AND** Rider has signed in **AND** System is online  
 **Postcondition**: On success, estimated fare displayed  
 **Basic Flow**:  
 1. The system calculates a fair fare  
@@ -96,7 +96,7 @@ UC-R02: ShowCurrentRequests
 **Participating actor**: rider  
 **Goal**: Rider is able to confirm the completion of a request and enable payment  
 **Trigger**: Rider chooses the confirm option  
-**Precondition**: Rider has a request in progress    
+**Precondition**: Rider has a request in progress **AND** Rider has signed in **AND** System is online  
 **Postcondition**: On success, the completion of a request has been confirmed, payment is paid  
 **Basic Flow**:  
 1. System set the status of the request to "completed", and prompts the rider to choose a payment option  
@@ -116,7 +116,7 @@ UC-R01: RequestRides
 **Participating actor**: rider  
 **Goal**: Rider is able to choose from a list of acceptances   
 **Trigger**: Rider chooses the accept option  
-**Precondition**: Rider's request has at least one available acceptance  
+**Precondition**: Rider's request has at least one available acceptance **AND** Rider has signed in **AND** System is online  
 **Postcondition**: On success, the rider accepts only one offer  
 **Basic Flow**:  
 1. The system lists available acceptances, prompting for a selection  
