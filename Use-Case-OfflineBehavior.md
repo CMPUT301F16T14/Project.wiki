@@ -13,11 +13,11 @@
 Null   
 
 ##UC-OB02
-**Use case Name**: ViewRequestHistory 
+**Use case Name**: ViewRequestHistory   
 **User Story**: US08.02.01  
 **Test case**: testViewRequestHistory()   
 **Participating actor**: Rider  
-**Goal**: Rider can view request histories 
+**Goal**: Rider can view request histories   
 **Trigger**: Rider chooses the request history option  
 **Precondition**: There are requests in list made by Rider  
 **Postcondition**: On success, request histories displayed  
