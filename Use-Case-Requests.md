@@ -1,6 +1,6 @@
 ##UC-R01
 **Use case Name**: RequestRides  
-**User Story**: US01.01.01  
+**User Story**: US01.01.01  US08.03.01
 **Test case**: testRequest()   
 **Participating actor**: rider  
 **Goal**: Rider is able to request rides between two locations  
@@ -15,7 +15,11 @@
 **Exception**:  
 3 If owner enters invalid locations  
 3.1 System displays an error message  
-3.2 System return to step 1  
+3.2 System returns to step 1  
+4 If the Rider is offline  
+4.1 Add the request to the pending list  
+4.2 System continuously check whether the system is back online  
+4.3 If the system is online, push the pending list to the server  
 
 ##UC-R02
 **Use case Name**: ShowCurrentRequests  
