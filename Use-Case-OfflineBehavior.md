@@ -8,7 +8,7 @@
 **Precondition**: There are requests in list accepted by Driver  
 **Postcondition**: On success, acceptance histories displayed  
 **Basic Flow**:  
-1. System scans all requests and lists acceptance histories of the Driver
+1. System scans all requests and lists acceptance histories of the Driver  
 **Exception**:  
 Null   
 
@@ -22,6 +22,6 @@ Null
 **Precondition**: There are requests in list made by Rider  
 **Postcondition**: On success, request histories displayed  
 **Basic Flow**:  
-1. System scans all requests and lists request histories made by the Rider
+1. System scans all requests and lists request histories made by the Rider  
 **Exception**:  
 Null  
