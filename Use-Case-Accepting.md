@@ -1,6 +1,6 @@
 ##UC-A01
 **Use case Name**: AcceptRequest  
-**User Story**: US05.01.01  US01.03.01  
+**User Story**: US05.01.01  US01.03.01  US08.04.01
 **Test case**: testAcceptRequest()   
 **Participating actor**: Driver  
 **Goal**: Driver can accept a request he agrees with  
@@ -11,9 +11,13 @@
 1. System sets the target request's status to "Accepted"  
 2. System notifies the Rider that his/her request has been accepted  
 **Exception**:  
-1 If the request is canceled by the Rider  
-1.1 System displays an error  
-1.2 AcceptRequest function exits  
+1.1 If the request is canceled by the Rider  
+1.1.1 System displays an error  
+1.1.2 AcceptRequest function exits  
+1.2 If the Driver is offline  
+1.2.1 Add the acceptance to the pending list  
+1.2.2 System continuously check whether the system is back online  
+1.2.3 If the system is online, push the pending list to the server  
 **Includes**:  
 UC-SE01: SearchRequests  
 
