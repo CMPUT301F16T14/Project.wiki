@@ -5,7 +5,7 @@
 **Participating actor**: Driver  
 **Goal**: Driver can view acceptance histories  
 **Trigger**: Driver chooses the acceptance history option  
-**Precondition**: There are requests in list accepted by Driver  
+**Precondition**: There are requests in list accepted by Driver  **AND** Driver has signed in  
 **Postcondition**: On success, acceptance histories displayed  
 **Basic Flow**:  
 1. System scans all requests and lists acceptance histories of the Driver  
@@ -19,7 +19,7 @@ Null
 **Participating actor**: Rider  
 **Goal**: Rider can view request histories   
 **Trigger**: Rider chooses the request history option  
-**Precondition**: There are requests in list made by Rider  
+**Precondition**: There are requests in list made by Rider  **AND** Rider has signed in  
 **Postcondition**: On success, request histories displayed  
 **Basic Flow**:  
 1. System scans all requests and lists request histories made by the Rider  
