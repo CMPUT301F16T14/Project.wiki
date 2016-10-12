@@ -5,7 +5,7 @@
 **Participating actor**: Driver  
 **Goal**: Driver can accept a request he agrees with  
 **Trigger**: Driver chooses the accept option  
-**Precondition**: There are requests in list requested by rider  **AND** Driver has signed in  
+**Precondition**: There are requests in list requested by rider **AND** Driver has signed in  
 **Postcondition**: On success, request accepted, status of the request changes to "Accepted"  
 **Basic Flow**:  
 1. System sets the target request's status to "Accepted"  
@@ -29,7 +29,7 @@ UC-SE01: SearchRequests
 **Participating actor**: Driver  
 **Goal**: Driver can accept the offered payment upon completion  
 **Trigger**: Driver chooses to accept offered payment  
-**Precondition**: The Rider has confirmed completion of a request and enable payment  **AND** Driver has signed in  **AND** System is online  
+**Precondition**: The Rider has confirmed completion of a request and enable payment **AND** Driver has signed in **AND** System is online  
 **Postcondition**: On success, transaction completed  
 **Basic Flow**:  
 1. System completes the request  
@@ -48,7 +48,7 @@ UC-R07: ConfirmCompletion
 **Participating actor**: Driver  
 **Goal**: Driver can view a list of accepted requests that are pending, with its description and locations  
 **Trigger**: Driver chooses to view the pending requests  
-**Precondition**: There are requests in list accepted by Driver which are still in pending  **AND** Driver has signed in  **AND** System is online  
+**Precondition**: There are requests in list accepted by Driver which are still in pending **AND** Driver has signed in **AND** System is online  
 **Postcondition**: On success, pending request list displayed and Driver sees the detailed information  
 **Basic Flow**:  
 1. System lists matching requests, prompting for a selection  
@@ -66,7 +66,7 @@ UC-R07: ConfirmCompletion
 **Participating actor**: Driver  
 **Goal**: Driver can view the status of his acceptances  
 **Trigger**: Driver chooses to view the status of his acceptances  
-**Precondition**: There are acceptance in list  **AND** Driver has signed in  **AND** System is online  
+**Precondition**: There are acceptance in list **AND** Driver has signed in **AND** System is online  
 **Postcondition**: On success, acceptance list displayed and Driver sees the status of the target acceptance  
 **Basic Flow**:  
 1. System lists acceptances, prompting for a selection  
