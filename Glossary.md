@@ -2,7 +2,7 @@
 The name of our Android application. This application is designed for those people who have cars, thus willing to provide a ride when they are free. And for those people who need a ride to go to somewhere for convenient. One person can be both a rider and a driver, but maybe not at the same time. This application will help people make some extra money at their leisure time, also provides simple transportation.  
 
 ##Driver
-A driver is the person who can search for recent car request and browse for nearby requests and accept ride requests that they are willing to fulfil. Each driver should has his or her own car, and specific car information(like color, type, capacity, etc) and personal contact information.  
+A driver is the person who can search for recent car request and browse for nearby requests and accept ride requests that they are willing to fullfil. Each driver should has his or her own car, and specific car information(like color, type, capacity, etc) and personal contact information.  
 
 ##Rider
 A rider is the person who are able to post requests for rides. Riders will describe the start and end of their ride and can have estimate of fair fare to drivers. A rider also have contact information displayed for drivers to reach. Riders are allowed to choose drivers from a lost of acceptances. 
@@ -47,7 +47,11 @@ An action that a driver can view the nearby requests, who is requesting for cars
 An action for a driver who accept a request and the payment, can either be a request from a rider or the driver's offer. Drivers may have several acceptance at different times but may not at the same time.  
 
 ##Offline  
-A situation where drivers or riders are disable to have internet connection. But they can still pre-order or pre-accept, and once they get connectivity again those pre-orders and pre-accepts will be automatically sent.  
+A situation where drivers or riders are disable to have internet connection, ie lacks of connectivity. But they can still pre-order or pre-accept, and once they get connectivity again those pre-orders and pre-accepts will be automatically sent.  
+Refer to:  
+https://en.wikipedia.org/wiki/Online_and_offline  
 
 ##Location  
-Locations are the source and destination of a ride which can be shown on a map.
+Locations are used to identify the point or area(source and destination) of a ride which can be shown on a map.  
+Refer to:  
+https://en.wikipedia.org/wiki/Location_(geography)
