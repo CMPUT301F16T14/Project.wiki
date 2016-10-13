@@ -1,1 +1,1 @@
-Our project is in .. license.
+Our project is in Apache License.
