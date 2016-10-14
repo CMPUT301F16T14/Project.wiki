@@ -30,10 +30,10 @@ Seven. Lynn taps on YES to confirm Shin's acceptance of Lynn's request.
 
 Eight. Lynn then checks all confirmed requests from the On the Road menu.
 
-https://cloud.githubusercontent.com/assets/11567730/19381907/0882e82a-91bb-11e6-8ec6-8f3db46f8654.png
+![onRoad](https://cloud.githubusercontent.com/assets/11567730/19381907/0882e82a-91bb-11e6-8ec6-8f3db46f8654.png)
 
 Nine. Lynn completes and settles her payment upon her arrival of U of A by confirming finish&pay button.
 
-https://cloud.githubusercontent.com/assets/11567730/19382174/49467b82-91bc-11e6-924f-09c8ee5a69b4.png
+![finish](https://cloud.githubusercontent.com/assets/11567730/19382174/49467b82-91bc-11e6-924f-09c8ee5a69b4.png)
 
 Lynn's one time of using Beep ends
