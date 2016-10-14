@@ -1,3 +1,15 @@
+1. [[Requests]]    
+2. [[Status]]  
+3. [[User profile]]    
+4. [[Searching]]  
+5. [[Accepting]]  
+6. to be edit  
+7. to be edit 
+8. [[Offline behavior]]  
+9. to be edit  
+10. [[Location]]
+
+
 ##[Requests](Use Case Requests)
 US 01.01.01  
 As a rider, I want to request rides between two locations.
