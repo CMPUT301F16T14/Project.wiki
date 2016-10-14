@@ -47,3 +47,6 @@ this screen shows src and des location of a request and its estimated price that
 ![completion](https://cloud.githubusercontent.com/assets/11567730/19383309/db92f624-91c0-11e6-8529-635f3dbcb2f6.png)
 
 after drives acceptance of a request is confirmed by a rider and the rider paid the service fee upon completion of the ride, drive should be notified that rider has paid and the whole transection is done.
+
+#here is a overview of all UI layouts of current developing progress#
+![all UI](https://cloud.githubusercontent.com/assets/11567730/19383827/8cea24ea-91c3-11e6-8b0a-d92428073a36.png)
