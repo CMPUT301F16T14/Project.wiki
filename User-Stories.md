@@ -1,5 +1,5 @@
 1. [Requests](##Requests)   
-2. Status  
+2. [Status](##Status)  
 3. User profile    
 4. Searching  
 5. Accepting  
