@@ -4,7 +4,7 @@
 **Test case**:  
 [testRequestRide()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/androidTest/java/ca/ualberta/project/cmput301f16t14/beep/RequestsTest.java#L32)
 [testRequestRideOffline()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/androidTest/java/ca/ualberta/project/cmput301f16t14/beep/RequestsTest.java#L48)
-[testRequestByLocations()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/androidTest/java/ca/ualberta/project/cmput301f16t14/beep/RequestsTest.java#L81)  
+[testRequestByLocations()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/androidTest/java/ca/ualberta/project/cmput301f16t14/beep/RequestsTest.java#L66)  
 **Participating actor**: rider  
 **Goal**: Rider is able to request rides between two locations on map  
 **Trigger**: Rider chooses the request option  
