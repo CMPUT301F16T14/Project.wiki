@@ -1,7 +1,8 @@
 ##UC-OB01
 **Use case Name**: ViewAcceptanceHistory  
 **User Story**: US08.01.01  
-**Test case**: testViewAcceptanceHistory()  
+**Test case**: 
+[testViewAcceptanceHistory()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/androidTest/java/ca/ualberta/project/cmput301f16t14/beep/OfflineBehaviorTest.java#L32)  
 **Participating actor**: Driver  
 **Goal**: Driver can view acceptance histories  
 **Trigger**: Driver chooses the acceptance history option  
@@ -15,7 +16,8 @@ Null
 ##UC-OB02
 **Use case Name**: ViewRequestHistory   
 **User Story**: US08.02.01  
-**Test case**: testViewRequestHistory()   
+**Test case**: 
+[testViewRequestHistory()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/androidTest/java/ca/ualberta/project/cmput301f16t14/beep/OfflineBehaviorTest.java#L62)  
 **Participating actor**: Rider  
 **Goal**: Rider can view request histories   
 **Trigger**: Rider chooses the request history option  
