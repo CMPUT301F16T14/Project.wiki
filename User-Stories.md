@@ -60,7 +60,7 @@ As a driver, I want to be notified if my ride offer was accepted.
 
 
 
-##[Offline behavior](Use Case OfflineBehavoir)
+##[Offline behavior](Use Case OfflineBehavior)
 US 08.01.01  
 As an driver, I want to see requests that I already accepted while offline.
 
