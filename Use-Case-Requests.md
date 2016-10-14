@@ -26,7 +26,8 @@
 ##UC-R02
 **Use case Name**: ShowCurrentRequests  
 **User Story**: US01.02.01  
-**Test case**: testShowCurrentRequests()   
+**Test case**: 
+[testRequestRide()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/androidTest/java/ca/ualberta/project/cmput301f16t14/beep/RequestsTest.java#L32)   
 **Participating actor**: rider  
 **Goal**: Rider sees the current requests  
 **Trigger**: Rider chooses to see the current requests which he has opened  
