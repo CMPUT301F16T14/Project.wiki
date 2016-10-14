@@ -1,7 +1,9 @@
 ##UC-SE01   
 **Use case Name**: SearchRequests  
 **User Story**: US04.01.01  US04.02.01  
-**Test case**: testSearchRequestsByGeo() testSearchRequestsByKeyword()  
+**Test case**: 
+[testSearchRequestsByGeo()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/androidTest/java/ca/ualberta/project/cmput301f16t14/beep/SearchingTest.java#L22)
+[testSearchRequestsByKeyword()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/androidTest/java/ca/ualberta/project/cmput301f16t14/beep/SearchingTest.java#L47)  
 **Participating actor**: Driver  
 **Goal**: Driver can browse and search for open requests  
 **Trigger**: Driver chooses the search option  
@@ -17,7 +19,8 @@ Null
 ##UC-SE01-A  
 **Use case Name**: SearchRequestsByGeo  
 **User Story**: US04.01.01  
-**Test case**: testSearchRequestsByGeo()   
+**Test case**: 
+[testSearchRequestsByGeo()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/androidTest/java/ca/ualberta/project/cmput301f16t14/beep/SearchingTest.java#L22)
 **Participating actor**: Driver  
 **Goal**: Driver can browse and search for open requests by geo-location   
 **Trigger**: Driver chooses the geographical search option   
@@ -35,7 +38,8 @@ Null
 ##UC-SE01-B  
 **Use case Name**: SearchRequestsByKeyword  
 **User Story**: US04.01.01  
-**Test case**: testSearchRequestsByKeyword()   
+**Test case**: 
+[testSearchRequestsByKeyword()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/androidTest/java/ca/ualberta/project/cmput301f16t14/beep/SearchingTest.java#L47)   
 **Participating actor**: Driver  
 **Goal**: Driver can browse and search for open requests by keyword     
 **Trigger**: Driver chooses the searching by keyword option   
