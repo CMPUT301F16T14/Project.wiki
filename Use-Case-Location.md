@@ -1,7 +1,8 @@
 ##UC-L01   
 **Use case Name**: ViewRequestRoute  
 **User Story**: US10.02.01    
-**Test case**: testViewRequestRoute()    
+**Test case**: 
+[testViewRequestRoute()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/androidTest/java/ca/ualberta/project/cmput301f16t14/beep/LocationTest.java#L21)  
 **Participating actor**: Driver  
 **Goal**: Driver can view start and end geo location on a map for a request    
 **Trigger**: Driver chooses the view route option  
