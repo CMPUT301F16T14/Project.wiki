@@ -19,6 +19,7 @@ Scenario of Story Board: A  user, Lynn, used Beep application finishing a succes
 5. Lynn checked all the requests is pending, taps on the only one she just made.
 
 ![Requests](https://cloud.githubusercontent.com/assets/11567730/19381120/73f5d3a0-91b7-11e6-8190-b4127ab76478.png)
+
 6. Lynn finds that two drivers have accept her request, but only confirms Shin's acceptance since he's near.
 
 ![confirm ](https://cloud.githubusercontent.com/assets/11567730/19381450/d44ebc48-91b8-11e6-9611-94f42eba58bf.png)
