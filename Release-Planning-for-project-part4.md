@@ -1,6 +1,6 @@
 ##Oct.24-Oct.30 First Week  
 
-Requests:  
+###Requests:  
 UC 01.01.01 As a rider, I want to request rides between two locations.  
 UC 01.02.01 As a rider, I want to see current requests I have open.  
 UC 01.03.01 As a rider, I want to be notified if my request is accepted.  
@@ -9,6 +9,16 @@ UC 01.05.01 As a rider, I want to be able to phone or email the driver who accep
 UC 01.06.01 As a rider, I want an estimate of a fair fare to offer to drivers.  
 UC 01.07.01 As a rider, I want to confirm the completion of a request and enable payment.  
 UC 01.08.01 As a rider, I want to confirm a driver's acceptance. This allows us to choose from a list of acceptances if more than 1 driver accepts simultaneously.  
+
+Work Assign:
+* Code: 
+   1. Qikai: estimate the fare, confirm completion and make a payment
+   2. Ting: request part including view request, be notified request
+   3. Jinzhu: request part including add request,  cancel request
+   4. Xizi: phone or call the driver who accept the request
+   5. Xinqi: choose from a list of acceptances
+* UML:  
+   1. Discuss together when have group meeting  
 
 ##Oct.31-Nov.6 Second Week  
 Status:  
