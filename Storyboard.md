@@ -2,4 +2,4 @@ Scenario of Story Board: A  user, Lynn, used Beep application finishing a succes
   
 1. Right after Lynn opened the Beep app, she entered her account that had registed before
 
-/Users/Shin/Desktop/login.png
+![](https://cloud.githubusercontent.com/assets/11567730/19380355/2af56376-91b4-11e6-9290-d900bf1daa2a.png)
