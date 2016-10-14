@@ -27,7 +27,7 @@
 **Use case Name**: ShowCurrentRequests  
 **User Story**: US01.02.01  
 **Test case**: 
-[testRequestRide()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/androidTest/java/ca/ualberta/project/cmput301f16t14/beep/RequestsTest.java#L32)   
+[testRequestRide()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/androidTest/java/ca/ualberta/project/cmput301f16t14/beep/RequestsTest.java#L32)     
 **Participating actor**: rider  
 **Goal**: Rider sees the current requests  
 **Trigger**: Rider chooses to see the current requests which he has opened  
@@ -43,7 +43,8 @@
 ##UC-R04 
 **Use case Name**: CancelRequest  
 **User Story**: US01.04.01  
-**Test case**: testCancelRequest()   
+**Test case**: 
+[testCancelRequest()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/androidTest/java/ca/ualberta/project/cmput301f16t14/beep/RequestsTest.java#L79)  
 **Participating actor**: rider  
 **Goal**: Rider is able to cancel requests  
 **Trigger**: Rider chooses the cancel requests option  
@@ -62,7 +63,8 @@ UC-R02: ShowCurrentRequests
 ##UC-R05
 **Use case Name**: ContactDriver  
 **User Story**: US01.05.01  
-**Test case**: testContactDriver()   
+**Test case**: 
+[testContactDriver()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/androidTest/java/ca/ualberta/project/cmput301f16t14/beep/RequestsTest.java#L97)  
 **Participating actor**: rider  
 **Goal**: Rider is able to contact the driver who accepted a request    
 **Trigger**: Rider chooses the contact driver option  
@@ -79,7 +81,8 @@ UC-R02: ShowCurrentRequests
 ##UC-R06
 **Use case Name**: EstimateFare   
 **User Story**: US01.06.01  
-**Test case**: testEstimateFare()   
+**Test case**: 
+[testEstimateFare()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/androidTest/java/ca/ualberta/project/cmput301f16t14/beep/RequestsTest.java#L115)  
 **Participating actor**: rider  
 **Goal**: Rider is able to get an estimate of a fair fare of a request   
 **Trigger**: Rider chooses the estimate option  
@@ -96,7 +99,8 @@ UC-R02: ShowCurrentRequests
 ##UC-R07
 **Use case Name**: ConfirmCompletion  
 **User Story**: US01.07.01  
-**Test case**: testConfirmCompletion()   
+**Test case**: 
+[testConfirmCompletion()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/androidTest/java/ca/ualberta/project/cmput301f16t14/beep/RequestsTest.java#L126)  
 **Participating actor**: rider  
 **Goal**: Rider is able to confirm the completion of a request and enable payment  
 **Trigger**: Rider chooses the confirm option  
@@ -116,7 +120,8 @@ UC-R01: RequestRides
 ##UC-R08
 **Use case Name**: ConfirmDriverAcceptance  
 **User Story**: US01.08.01  
-**Test case**: testConfirmDriverAcceptance()   
+**Test case**: 
+[testConfirmDriverAcceptance()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/androidTest/java/ca/ualberta/project/cmput301f16t14/beep/RequestsTest.java#L156)  
 **Participating actor**: rider  
 **Goal**: Rider is able to choose from a list of acceptances   
 **Trigger**: Rider chooses the accept option  
