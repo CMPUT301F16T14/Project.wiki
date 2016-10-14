@@ -8,7 +8,7 @@
 
 The very first screen of Beep. user can sign in or sign up.
 
-![signup](https://cloud.githubusercontent.com/assets/11567730/19382801/ec1c62ca-91be-11e6-84b6-99041f2c6a70.png)
+![signup](https://cloud.githubusercontent.com/assets/11567730/19402258/60822ba0-921d-11e6-90ce-d09a3b653830.png)
 
 New users sign up by providing valid username, password, email and phone number.
 
