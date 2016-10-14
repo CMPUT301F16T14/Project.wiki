@@ -20,7 +20,7 @@ Null
 **Use case Name**: SearchRequestsByGeo  
 **User Story**: US04.01.01  
 **Test case**: 
-[testSearchRequestsByGeo()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/androidTest/java/ca/ualberta/project/cmput301f16t14/beep/SearchingTest.java#L22)
+[testSearchRequestsByGeo()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/androidTest/java/ca/ualberta/project/cmput301f16t14/beep/SearchingTest.java#L22)  
 **Participating actor**: Driver  
 **Goal**: Driver can browse and search for open requests by geo-location   
 **Trigger**: Driver chooses the geographical search option   
