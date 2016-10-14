@@ -1,6 +1,6 @@
 ##Oct.24-Oct.30 First Week  
 
-###[Request](Use Case Request)  
+###[Request](Use Case Requests)  
 UC 01.01.01 As a rider, I want to request rides between two locations.  
 UC 01.02.01 As a rider, I want to see current requests I have open.  
 UC 01.03.01 As a rider, I want to be notified if my request is accepted.  
