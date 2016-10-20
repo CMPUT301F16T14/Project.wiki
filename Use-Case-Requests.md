@@ -1,10 +1,11 @@
 ##UC-R01
 **Use case Name**: RequestRides  
-**User Story**: US01.01.01  US08.03.01 US10.01.01   
+**User Story**: US01.01.01  US08.03.01 US10.01.01 US10.02.01  
 **Test case**:  
 [testRequestRide()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/androidTest/java/ca/ualberta/project/cmput301f16t14/beep/RequestsTest.java#L32)
 [testRequestRideOffline()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/androidTest/java/ca/ualberta/project/cmput301f16t14/beep/RequestsTest.java#L48)
-[testRequestByLocations()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/androidTest/java/ca/ualberta/project/cmput301f16t14/beep/RequestsTest.java#L66)  
+[testRequestByLocations()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/androidTest/java/ca/ualberta/project/cmput301f16t14/beep/RequestsTest.java#L66)
+[testViewRequestRoute()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/androidTest/java/ca/ualberta/project/cmput301f16t14/beep/LocationTest.java#L21)  
 **Participating actor**: rider  
 **Goal**: Rider is able to request rides between two locations on map  
 **Trigger**: Rider chooses the request option  
