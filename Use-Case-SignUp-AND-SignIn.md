@@ -22,10 +22,10 @@ Null
 **Precondition**: User has already signed up an account  
 **Postcondition**: On success, User signed in his account  
 **Basic Flow**:  
-1. System prompts User to enter username and password  
-2. User enters username and password  
+1. System prompts User to enter username  
+2. User enters username  
 3. System tries to register the user to the server  
 **Exception**:  
-3. If the username and password do not match  
+3. If the username does not exist  
 3.1 System displays an error  
 3.2 System returns to step 1  
