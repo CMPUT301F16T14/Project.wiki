@@ -54,4 +54,9 @@ https://en.wikipedia.org/wiki/Online_and_offline
 ##Location  
 Locations are used to identify the point or area(source and destination) of a ride which can be shown on a map.  
 Refer to:  
-https://en.wikipedia.org/wiki/Location_(geography)
+https://en.wikipedia.org/wiki/Location_(geography)  
+
+##Competitive products  
+There are two competitors ride sharing applications  
+https://www.uber.com/en-CA/?exp=hp-c  
+https://www.lyft.com 
