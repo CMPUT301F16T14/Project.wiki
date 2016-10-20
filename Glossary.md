@@ -56,7 +56,7 @@ Locations are used to identify the point or area(source and destination) of a ri
 Refer to:  
 https://en.wikipedia.org/wiki/Location_(geography)  
 
-##Competitive products  
+#Competitive products  
 There are two competitors ride sharing applications  
 https://www.uber.com/en-CA/?exp=hp-c  
 https://www.lyft.com 
