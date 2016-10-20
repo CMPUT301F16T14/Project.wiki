@@ -73,6 +73,7 @@ UC-R02: ShowCurrentRequests
 **Basic Flow**:  
 1. The system displays email address and phone number (if exists) of the driver, prompting for a selection  
 2. Rider browses and selects a way to contact  
+3. The system opens the phone or email application on the phone
 **Exception**:  
 1 If there is no contact information of the driver  
 1.1 System displays an error  
