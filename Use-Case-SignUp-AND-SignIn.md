@@ -5,7 +5,7 @@
 **Participating actor**: User  
 **Goal**: User can sign up an account   
 **Trigger**: User chooses the sign up option  
-**Precondition**: Null 
+**Precondition**: Null   
 **Postcondition**: On success, System has prompted user to create a profile  
 **Basic Flow**:  
 1. System prompts User to create a profile     
@@ -19,7 +19,7 @@ Null
 **Participating actor**: User  
 **Goal**: User can sign in his account   
 **Trigger**: User chooses the sign in option  
-**Precondition**: User has already signed up an account
+**Precondition**: User has already signed up an account  
 **Postcondition**: On success, User signed in his account  
 **Basic Flow**:  
 1. System prompts User to enter username and password  
