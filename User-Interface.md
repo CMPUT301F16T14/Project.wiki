@@ -1,7 +1,7 @@
 ##Here is an overview of all UI layouts of current progress#
 ![](https://cloud.githubusercontent.com/assets/11567730/19641359/9a806182-999d-11e6-80d8-665c5d564e8d.png)
 
-(see also https://cloud.githubusercontent.com/assets/11567730/19383827/8cea24ea-91c3-11e6-8b0a-d92428073a36.png)
+(see also https://cloud.githubusercontent.com/assets/11567730/19641359/9a806182-999d-11e6-80d8-665c5d564e8d.png)
 ##Major user interface layout of Beep#
 
 ![](https://cloud.githubusercontent.com/assets/11567730/19641360/9a97c3fe-999d-11e6-818b-1005fbf35c74.png)
