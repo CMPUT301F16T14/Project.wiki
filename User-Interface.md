@@ -1,16 +1,16 @@
 ##Here is an overview of all UI layouts of current progress#
-![all UI](https://cloud.githubusercontent.com/assets/11567730/19383827/8cea24ea-91c3-11e6-8b0a-d92428073a36.png)
+![](https://cloud.githubusercontent.com/assets/11567730/19641359/9a806182-999d-11e6-80d8-665c5d564e8d.png)
 
 (see also https://cloud.githubusercontent.com/assets/11567730/19383827/8cea24ea-91c3-11e6-8b0a-d92428073a36.png)
 ##Major user interface layout of Beep#
 
-![login](https://cloud.githubusercontent.com/assets/11567730/19380606/2f55d472-91b5-11e6-9c04-ca6714f7ce10.png)
+![](https://cloud.githubusercontent.com/assets/11567730/19641360/9a97c3fe-999d-11e6-818b-1005fbf35c74.png)
 
 The very first screen of Beep. user can sign in or sign up.
 
-![signup](https://cloud.githubusercontent.com/assets/11567730/19402258/60822ba0-921d-11e6-90ce-d09a3b653830.png)
+![](https://cloud.githubusercontent.com/assets/11567730/19641361/9a987434-999d-11e6-97a7-fa7aaf1cf746.png)
 
-New users sign up by providing valid username, password, email and phone number.
+New users sign up by providing valid username, email and phone number.
 
 ![ChoserMode](https://cloud.githubusercontent.com/assets/11567730/19380745/c488317a-91b5-11e6-9b3e-f85f33a84b6b.png)
 
