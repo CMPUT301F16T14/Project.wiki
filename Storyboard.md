@@ -2,7 +2,7 @@ Scenario: A  user, Lynn, used Beep application finishing a successful transectio
 
 One. Lynn opens the Beep app, entered her account that she had registered before to log in.
 
-![login](https://cloud.githubusercontent.com/assets/11567730/19380606/2f55d472-91b5-11e6-9c04-ca6714f7ce10.png)
+![](https://cloud.githubusercontent.com/assets/11567730/19641360/9a97c3fe-999d-11e6-818b-1005fbf35c74.png)
 
 Two. She chooses to be a rider as she needs a ride.
 
