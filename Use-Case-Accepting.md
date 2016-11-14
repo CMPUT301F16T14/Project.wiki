@@ -2,7 +2,7 @@
 **Use case Name**: AcceptRequest  
 **User Story**: US05.01.01  US01.03.01  US08.04.01  
 **Test case**: 
-[testAcceptRequest()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/androidTest/java/ca/ualberta/project/cmput301f16t14/beep/AcceptingTest.java#L32)  
+[testAcceptRequest()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/test/java/ca/ualberta/cs/linkai/beep/AcceptingTest.java#L36)  
 **Participating actor**: Driver  
 **Goal**: Driver can accept a request he agrees with  
 **Trigger**: Driver chooses the accept option  
@@ -27,7 +27,7 @@ UC-SE01: SearchRequests
 **Use case Name**: AcceptPayment  
 **User Story**: US05.01.01   
 **Test case**: 
-[testAcceptPayment()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/androidTest/java/ca/ualberta/project/cmput301f16t14/beep/AcceptingTest.java#L63)  
+[testAcceptPayment()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/test/java/ca/ualberta/cs/linkai/beep/AcceptingTest.java#L128)  
 **Participating actor**: Driver  
 **Goal**: Driver can accept the offered payment upon completion  
 **Trigger**: Driver chooses to accept offered payment  
@@ -47,7 +47,7 @@ UC-R07: ConfirmCompletion
 **Use case Name**: ViewPendingRequest  
 **User Story**: US05.02.01  
 **Test case**: 
-[testViewPendingRequest()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/androidTest/java/ca/ualberta/project/cmput301f16t14/beep/AcceptingTest.java#L96)  
+[testViewPendingRequest()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/test/java/ca/ualberta/cs/linkai/beep/AcceptingTest.java#L161)  
 **Participating actor**: Driver  
 **Goal**: Driver can view a list of accepted requests that are pending, with its description and locations  
 **Trigger**: Driver chooses to view the pending requests  
@@ -66,7 +66,7 @@ UC-R07: ConfirmCompletion
 **Use case Name**: ViewAcceptanceStatus  
 **User Story**: US05.03.01  
 **Test case**: 
-[testViewAcceptanceStatus()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/androidTest/java/ca/ualberta/project/cmput301f16t14/beep/AcceptingTest.java#L118)  
+[testViewAcceptanceStatus()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/test/java/ca/ualberta/cs/linkai/beep/AcceptingTest.java#L182)  
 **Participating actor**: Driver  
 **Goal**: Driver can view the status of his acceptances  
 **Trigger**: Driver chooses to view the status of his acceptances  
