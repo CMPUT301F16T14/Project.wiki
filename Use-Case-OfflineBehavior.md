@@ -2,7 +2,7 @@
 **Use case Name**: ViewAcceptanceHistory  
 **User Story**: US08.01.01  
 **Test case**: 
-[testViewAcceptanceHistory()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/androidTest/java/ca/ualberta/project/cmput301f16t14/beep/OfflineBehaviorTest.java#L32)  
+[testViewAcceptanceHistory()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/test/java/ca/ualberta/cs/linkai/beep/OfflineBehaviorTest.java#L36)  
 **Participating actor**: Driver  
 **Goal**: Driver can view acceptance histories  
 **Trigger**: Driver chooses the acceptance history option  
@@ -17,7 +17,7 @@ Null
 **Use case Name**: ViewRequestHistory   
 **User Story**: US08.02.01  
 **Test case**: 
-[testViewRequestHistory()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/androidTest/java/ca/ualberta/project/cmput301f16t14/beep/OfflineBehaviorTest.java#L62)  
+[testViewRequestHistory()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/test/java/ca/ualberta/cs/linkai/beep/OfflineBehaviorTest.java#L65)  
 **Participating actor**: Rider  
 **Goal**: Rider can view request histories   
 **Trigger**: Rider chooses the request history option  
