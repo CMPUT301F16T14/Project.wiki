@@ -2,10 +2,10 @@
 **Use case Name**: RequestRides  
 **User Story**: US01.01.01  US08.03.01 US10.01.01 US10.02.01  
 **Test case**:  
-[testRequestRide()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/androidTest/java/ca/ualberta/project/cmput301f16t14/beep/RequestsTest.java#L32)
-[testRequestRideOffline()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/androidTest/java/ca/ualberta/project/cmput301f16t14/beep/RequestsTest.java#L48)
-[testRequestByLocations()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/androidTest/java/ca/ualberta/project/cmput301f16t14/beep/RequestsTest.java#L66)
-[testViewRequestRoute()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/androidTest/java/ca/ualberta/project/cmput301f16t14/beep/LocationTest.java#L21)  
+[testRequestRide()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/test/java/ca/ualberta/cs/linkai/beep/RequestsTest.java#L35)
+[testRequestRideOffline()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/test/java/ca/ualberta/cs/linkai/beep/RequestsTest.java#L69)
+[testRequestByLocations()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/test/java/ca/ualberta/cs/linkai/beep/RequestsTest.java#L115)
+[testViewRequestRoute()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/test/java/ca/ualberta/cs/linkai/beep/LocationTest.java#L22)  
 **Participating actor**: rider  
 **Goal**: Rider is able to request rides between two locations on map  
 **Trigger**: Rider chooses the request option  
@@ -28,7 +28,7 @@
 **Use case Name**: ShowCurrentRequests  
 **User Story**: US01.02.01  
 **Test case**: 
-[testRequestRide()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/androidTest/java/ca/ualberta/project/cmput301f16t14/beep/RequestsTest.java#L32)     
+[testRequestRide()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/test/java/ca/ualberta/cs/linkai/beep/RequestsTest.java#L35)     
 **Participating actor**: rider  
 **Goal**: Rider sees the current requests  
 **Trigger**: Rider chooses to see the current requests which he has opened  
@@ -45,7 +45,7 @@
 **Use case Name**: CancelRequest  
 **User Story**: US01.04.01  
 **Test case**: 
-[testCancelRequest()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/androidTest/java/ca/ualberta/project/cmput301f16t14/beep/RequestsTest.java#L79)  
+[testCancelRequest()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/test/java/ca/ualberta/cs/linkai/beep/RequestsTest.java#L131)  
 **Participating actor**: rider  
 **Goal**: Rider is able to cancel requests  
 **Trigger**: Rider chooses the cancel requests option  
@@ -65,7 +65,7 @@ UC-R02: ShowCurrentRequests
 **Use case Name**: ContactDriver  
 **User Story**: US01.05.01  
 **Test case**: 
-[testContactDriver()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/androidTest/java/ca/ualberta/project/cmput301f16t14/beep/RequestsTest.java#L97)  
+[testContactDriver()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/test/java/ca/ualberta/cs/linkai/beep/RequestsTest.java#L169)  
 **Participating actor**: rider  
 **Goal**: Rider is able to contact the driver who accepted a request    
 **Trigger**: Rider chooses the contact driver option  
@@ -84,7 +84,7 @@ UC-R02: ShowCurrentRequests
 **Use case Name**: EstimateFare   
 **User Story**: US01.06.01  
 **Test case**: 
-[testEstimateFare()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/androidTest/java/ca/ualberta/project/cmput301f16t14/beep/RequestsTest.java#L115)  
+[testEstimateFare()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/test/java/ca/ualberta/cs/linkai/beep/RequestsTest.java#L188)  
 **Participating actor**: rider  
 **Goal**: Rider is able to get an estimate of a fair fare of a request   
 **Trigger**: Rider chooses the estimate option  
@@ -102,7 +102,7 @@ UC-R02: ShowCurrentRequests
 **Use case Name**: ConfirmCompletion  
 **User Story**: US01.07.01  
 **Test case**: 
-[testConfirmCompletion()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/androidTest/java/ca/ualberta/project/cmput301f16t14/beep/RequestsTest.java#L126)  
+[testConfirmCompletion()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/test/java/ca/ualberta/cs/linkai/beep/RequestsTest.java#L200)  
 **Participating actor**: rider  
 **Goal**: Rider is able to confirm the completion of a request and enable payment  
 **Trigger**: Rider chooses the confirm option  
@@ -123,7 +123,7 @@ UC-R01: RequestRides
 **Use case Name**: ConfirmDriverAcceptance  
 **User Story**: US01.08.01  
 **Test case**: 
-[testConfirmDriverAcceptance()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/androidTest/java/ca/ualberta/project/cmput301f16t14/beep/RequestsTest.java#L156)  
+[testConfirmDriverAcceptance()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/test/java/ca/ualberta/cs/linkai/beep/RequestsTest.java#L228)  
 **Participating actor**: rider  
 **Goal**: Rider is able to choose from a list of acceptances   
 **Trigger**: Rider chooses the accept option  
