@@ -11,17 +11,15 @@ Due to midterms, focused on UML and user interface design
 ###[Request](Use Case Requests)  
 UC 01.01.01 As a rider, I want to request rides between two locations.  
 UC 01.02.01 As a rider, I want to see current requests I have open.  
---UC 01.03.01 As a rider, I want to be notified if my request is accepted.  
---UC 01.04.01 As a rider, I want to cancel requests.  
---UC 01.05.01 As a rider, I want to be able to phone or email the driver who accepted a request.  
---UC 01.06.01 As a rider, I want an estimate of a fair fare to offer to drivers.  
---UC 01.07.01 As a rider, I want to confirm the completion of a request and enable payment.  
---UC 01.08.01 As a rider, I want to confirm a driver's acceptance. This allows us to choose from a list of acceptances if more than 1 driver accepts simultaneously.  
+UC 01.04.01 As a rider, I want to cancel requests.  
+UC 01.05.01 As a rider, I want to be able to phone or email the driver who accepted a request.  
+UC 01.06.01 As a rider, I want an estimate of a fair fare to offer to drivers.  
 
 `Work Assign:`
 * Code: 
    1. Jinzhu,Linkai: finish request rides between two locations 
    2. Xizi, Xingqi, Jinzhu, Linkai: finish see current requests I have open
+   3. Ting: estimate a fair (not actual calculate)
 * UML:  
    1. Discuss together when have group meeting  
  
@@ -55,9 +53,6 @@ UC 10.02.01 As a driver, I want to view start and end geo locations on a map for
  
 ###[Request](Use Case Requests)   
 UC 01.03.01 As a rider, I want to be notified if my request is accepted.  
-UC 01.04.01 As a rider, I want to cancel requests.  
-UC 01.05.01 As a rider, I want to be able to phone or email the driver who accepted a request.  
-UC 01.06.01 As a rider, I want an estimate of a fair fare to offer to drivers.  
 UC 01.07.01 As a rider, I want to confirm the completion of a request and enable payment.  
 UC 01.08.01 As a rider, I want to confirm a driver's acceptance. This allows us to choose from a list of acceptances if more than 1 driver accepts simultaneously.  
 
