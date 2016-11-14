@@ -2,9 +2,6 @@
 
 ###[Request](Use Case Requests)   
 UC 01.03.01 As a rider, I want to be notified if my request is accepted.  
-UC 01.04.01 As a rider, I want to cancel requests.  
-UC 01.05.01 As a rider, I want to be able to phone or email the driver who accepted a request.  
-UC 01.06.01 As a rider, I want an estimate of a fair fare to offer to drivers.  
 UC 01.07.01 As a rider, I want to confirm the completion of a request and enable payment.  
 UC 01.08.01 As a rider, I want to confirm a driver's acceptance. This allows us to choose from a list of acceptances if more than 1 driver accepts simultaneously.  
 
