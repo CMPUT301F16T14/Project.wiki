@@ -2,7 +2,7 @@
 **Use case Name**: CreateProfile  
 **User Story**: US03.01.01  
 **Test case**: 
-[testCreateProfile()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/androidTest/java/ca/ualberta/project/cmput301f16t14/beep/ProfileTest.java#L17)  
+[testCreateProfile()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/test/java/ca/ualberta/cs/linkai/beep/ProfileTest.java#L27)  
 **Participating actor**: User  
 **Goal**: User can create a profile  
 **Trigger**: User first sign up an account  
@@ -26,7 +26,7 @@ UC-SI01: SignUp
 **Use case Name**: EditProfile  
 **User Story**: US03.02.01  
 **Test case**: 
-[testEditProfile()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/androidTest/java/ca/ualberta/project/cmput301f16t14/beep/ProfileTest.java#L39)  
+[testEditProfile()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/test/java/ca/ualberta/cs/linkai/beep/ProfileTest.java#L79)  
 **Participating actor**: User  
 **Goal**: User can edit a profile  
 **Trigger**: User chooses the edit option  
@@ -45,7 +45,7 @@ UC-P01: CreateProfile
 **Use case Name**: ViewProfile  
 **User Story**: US03.03.01  
 **Test case**: 
-[testViewProfile()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/androidTest/java/ca/ualberta/project/cmput301f16t14/beep/ProfileTest.java#L64)  
+[testViewProfile()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/test/java/ca/ualberta/cs/linkai/beep/ProfileTest.java#L127)  
 **Participating actor**: User  
 **Goal**: User can view a profile  
 **Trigger**: User chooses a username presented for a thing  
