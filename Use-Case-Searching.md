@@ -2,8 +2,8 @@
 **Use case Name**: SearchRequests  
 **User Story**: US04.01.01  US04.02.01  
 **Test case**: 
-[testSearchRequestsByGeo()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/androidTest/java/ca/ualberta/project/cmput301f16t14/beep/SearchingTest.java#L22)
-[testSearchRequestsByKeyword()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/androidTest/java/ca/ualberta/project/cmput301f16t14/beep/SearchingTest.java#L47)  
+[testSearchRequestsByGeo()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/test/java/ca/ualberta/cs/linkai/beep/SearchingTest.java#L36)
+[testSearchRequestsByKeyword()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/test/java/ca/ualberta/cs/linkai/beep/SearchingTest.java#L72)  
 **Participating actor**: Driver  
 **Goal**: Driver can browse and search for open requests  
 **Trigger**: Driver chooses the search option  
@@ -20,7 +20,7 @@ Null
 **Use case Name**: SearchRequestsByGeo  
 **User Story**: US04.01.01  
 **Test case**: 
-[testSearchRequestsByGeo()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/androidTest/java/ca/ualberta/project/cmput301f16t14/beep/SearchingTest.java#L22)  
+[testSearchRequestsByGeo()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/test/java/ca/ualberta/cs/linkai/beep/SearchingTest.java#L36)  
 **Participating actor**: Driver  
 **Goal**: Driver can browse and search for open requests by geo-location   
 **Trigger**: Driver chooses the geographical search option   
@@ -39,7 +39,7 @@ Null
 **Use case Name**: SearchRequestsByKeyword  
 **User Story**: US04.01.01  
 **Test case**: 
-[testSearchRequestsByKeyword()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/androidTest/java/ca/ualberta/project/cmput301f16t14/beep/SearchingTest.java#L47)   
+[testSearchRequestsByKeyword()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/test/java/ca/ualberta/cs/linkai/beep/SearchingTest.java#L72)   
 **Participating actor**: Driver  
 **Goal**: Driver can browse and search for open requests by keyword     
 **Trigger**: Driver chooses the searching by keyword option   
