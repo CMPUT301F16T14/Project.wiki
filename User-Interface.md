@@ -1,3 +1,18 @@
+##Updates on UI
+![Welcome](https://cloud.githubusercontent.com/assets/11567730/20323222/0f53ea2c-ab39-11e6-91d6-cc7b49398c56.png)
+
+![Signup](https://cloud.githubusercontent.com/assets/11567730/20323219/0f52ca3e-ab39-11e6-8543-a0d61f372ed3.png)
+
+![EditProfile](https://cloud.githubusercontent.com/assets/11567730/20323217/0f4f6290-ab39-11e6-83a8-4e5b572708b8.png)
+
+![ProfileView](https://cloud.githubusercontent.com/assets/11567730/20323218/0f52a748-ab39-11e6-88c2-cf1fd2dbfc30.png)
+
+![Estimate](https://cloud.githubusercontent.com/assets/11567730/20323221/0f533398-ab39-11e6-99a3-36be971be9fd.png)
+
+![Settings](https://cloud.githubusercontent.com/assets/11567730/20323224/0f6a5f28-ab39-11e6-9d61-7bd3a66ab184.png)
+
+![DriverMain](https://cloud.githubusercontent.com/assets/11567730/20323220/0f535f44-ab39-11e6-9f8f-474d6e1d87dd.png)
+
 ##Here is an overview of all UI layouts of current progress#
 ![](https://cloud.githubusercontent.com/assets/11567730/19641359/9a806182-999d-11e6-80d8-665c5d564e8d.png)
 
