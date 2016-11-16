@@ -22,7 +22,17 @@ US 01.07.01
 As a rider, I want to confirm the completion of a request and enable payment.
 
 US 01.08.01  
-As a rider, I want to confirm a driver's acceptance. This allows us to choose from a list of acceptances if more than 1 driver accepts simultaneously.
+As a rider, I want to confirm a driver's acceptance. This allows us to choose from a list of acceptances if more than 1 driver accepts simultaneously.  
+
+US 1.09.01  
+As a rider, I should see a description of the driver's vehicle.  
+
+US 1.10.01   
+As a rider, I want to see some summary rating of the drivers who accepted my offers.  
+
+US 1.11.01  
+As a rider, I want to rate a driver for his/her service (1-5).
+
 
 
 ##[Status](Use Case Status)
@@ -37,14 +47,26 @@ US 03.02.01
 As a user, I want to edit the contact information in my profile.
 
 US 03.03.01  
-As a user, I want to, when a username is presented for a thing, retrieve and show its contact information.
+As a user, I want to, when a username is presented for a thing, retrieve and show its contact information.  
+
+US 03.04.01  
+As a driver, in my profile I can provide details about the vehicle I drive.
 
 ##[Searching](Use Case Searching)
 US 04.01.01  
 As a driver, I want to browse and search for open requests by geo-location.
 
 US 04.02.01  
-As a driver, I want to browse and search for open requests by keyword.
+As a driver, I want to browse and search for open requests by keyword.  
+
+US 04.03.01  
+As a driver, I should be able filter request searches by price per KM and price.  
+
+US 04.04.01   
+As a driver, I should be able to see the addresses of the requests.  
+
+US 04.05.01    
+As a driver, I should be able to search by address or nearby an address.  
 
 ##[Accepting](Use Case Accepting)
 US 05.01.01  
