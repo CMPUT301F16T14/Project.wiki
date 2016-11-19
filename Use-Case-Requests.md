@@ -141,5 +141,39 @@ UC-R01: RequestRides
 3.1 System displays an error  
 3.2 System returns to step 1  
 
+##UC-R09
+**Use case Name**: ViewVehicleDetail   
+**User Story**: US01.09.01  
+**Test case**: 
+[testViewVehicleDetail()!!!](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/test/java/ca/ualberta/cs/linkai/beep/RequestsTest.java#L188)  
+**Participating actor**: rider  
+**Goal**: Rider is able to get a description of the driver's vehicle   
+**Trigger**: Rider chooses the vehicle detail option  
+**Precondition**: !!! **AND** Rider has signed in **AND** System is online  
+**Postcondition**: On success, the vehicle detail displayed  
+**Basic Flow**:  
+1. The system calculates a fair fare  
+2. The system displays the fare  
+**Exception**:  
+1 If the start and end are located in the same place, fare equals to zero  
+1.1 System displays an error message  
+1.2 EstimateFare function exit  
 
+##UC-R10
+**Use case Name**: ViewDriverRating  
+**User Story**: US01.10.01  
+**Test case**: 
+[testViewDriverRating()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/test/java/ca/ualberta/cs/linkai/beep/RequestsTest.java#L169)  
+**Participating actor**: rider  
+**Goal**: Rider is able to see some summary rating of the drivers who accepted his offers    
+**Trigger**: Rider chooses the view Driver Rating option  
+**Precondition**: Rider's requests has been accepted by a driver**AND** Rider has signed in **AND** System is online  
+**Postcondition**: On success, Rider get the summary rating of the drivers who accepted his offers   
+**Basic Flow**:  
+1. The system calculates a summary rating for each drivers who accepted Rider's offers  
+2. The system displays the summary rating 
+**Exception**:  
+1 If there is no contact information of the driver  
+1.1 System displays an error  
+1.2 ContactDriver function exit  
 ***
