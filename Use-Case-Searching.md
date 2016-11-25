@@ -1,6 +1,6 @@
 ##UC-SE01   
 **Use case Name**: SearchRequests  
-**User Story**: US04.01.01  US04.02.01  
+**User Story**: US04.01.01  US04.02.01 US04.04.01  
 **Test case**: 
 [testSearchRequestsByGeo()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/test/java/ca/ualberta/cs/linkai/beep/SearchingTest.java#L36)
 [testSearchRequestsByKeyword()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/test/java/ca/ualberta/cs/linkai/beep/SearchingTest.java#L72)  
@@ -12,7 +12,7 @@
 **Basic Flow**:  
 1. The system prompts the user to submit search conditions  
 2. Driver submits search conditions  
-3. System lists requests that meet the search conditions  
+3. System lists requests that meet the search conditions with its addresses  
 **Exception**:  
 Null   
 
@@ -29,7 +29,7 @@ Null
 **Basic Flow**:  
 1. The system prompts the user to submit geographical search conditions  
 2. Driver submits geographical search conditions  
-3. System lists requests that meet the geographical search conditions  
+3. System lists requests that meet the geographical search conditions with its addresses   
 **Exception**:  
 3 If the geo-location does not exist  
 3.1 System displays an error  
@@ -48,6 +48,6 @@ Null
 **Basic Flow**:  
 1. The system prompts the user to submit keyword-search conditions  
 2. Driver submits keyword-search conditions  
-3. System lists requests that meet the keyword-search conditions  
+3. System lists requests that meet the keyword-search conditions with its addresses   
 **Exception**:  
 Null   
