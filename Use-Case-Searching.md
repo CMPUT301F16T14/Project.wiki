@@ -18,7 +18,7 @@ Null
 
 ##UC-SE01-A  
 **Use case Name**: SearchRequestsByGeo  
-**User Story**: US04.01.01  
+**User Story**: US04.01.01 US04.05.01   
 **Test case**: 
 [testSearchRequestsByGeo()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/test/java/ca/ualberta/cs/linkai/beep/SearchingTest.java#L36)  
 **Participating actor**: Driver  
@@ -51,3 +51,5 @@ Null
 3. System lists requests that meet the keyword-search conditions with its addresses   
 **Exception**:  
 Null   
+
+   
