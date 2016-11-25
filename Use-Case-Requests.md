@@ -164,18 +164,18 @@ Null
 [testViewDriverRating()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/test/java/ca/ualberta/cs/linkai/beep/RequestsTest.java#L169)  
 **Participating actor**: rider  
 **Goal**: Rider is able to see some summary rating of the drivers who accepted his offers    
-**Trigger**: Rider chooses the view Driver Rating option  
-**Precondition**: Rider's requests has been accepted by a driver **AND** Rider has signed in **AND** System is online  
-**Postcondition**: On success, Rider get the summary rating of the drivers who accepted his offers   
-**Basic Flow**:  
+**Trigger**: Rider chooses the view Driver Rating option    
+**Precondition**: Rider's requests has been accepted by a driver **AND** Rider has signed in **AND** System is online      
+**Postcondition**: On success, Rider get the summary rating of the drivers who accepted his offers     
+**Basic Flow**:    
 1. The system calculates a summary rating for each drivers who accepted Rider's offers  
-2. The system displays the summary rating 
+2. The system displays the summary rating  
 **Exception**:  
-1 If the driver has never been rated before 
+1 If the driver has never been rated before  
 1.1 System displays a message to show the driver is new  
 
-##UC-R11
-**Use case Name**: RateDriver
+##UC-R11  
+**Use case Name**: RateDriver  
 **User Story**: US01.11.01  
 **Test case**: 
 [testRateDriver()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/test/java/ca/ualberta/cs/linkai/beep/RequestsTest.java#L169)  
@@ -190,6 +190,5 @@ Null
 3. The system upload the rating to server   
 **Exception**:  
 Null  
-
 ***
 
