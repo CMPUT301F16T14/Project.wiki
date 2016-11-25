@@ -145,19 +145,17 @@ UC-R01: RequestRides
 **Use case Name**: ViewVehicleDetail   
 **User Story**: US01.09.01  
 **Test case**: 
-[testViewVehicleDetail()!!!](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/test/java/ca/ualberta/cs/linkai/beep/RequestsTest.java#L188)  
+[testViewVehicleDetail()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/test/java/ca/ualberta/cs/linkai/beep/RequestsTest.java#L188)  
 **Participating actor**: rider  
 **Goal**: Rider is able to get a description of the driver's vehicle   
 **Trigger**: Rider chooses the vehicle detail option  
-**Precondition**: !!! **AND** Rider has signed in **AND** System is online  
+**Precondition**: Driver has entered his vehicle detail **AND** Rider's request has been accepted by at least one driver **AND** Rider has signed in **AND** System is online  
 **Postcondition**: On success, the vehicle detail displayed  
 **Basic Flow**:  
-1. The system calculates a fair fare  
-2. The system displays the fare  
+1. The system searches the vehicle detail online   
+2. The system displays the vehicle detail  
 **Exception**:  
-1 If the start and end are located in the same place, fare equals to zero  
-1.1 System displays an error message  
-1.2 EstimateFare function exit  
+Null   
 
 ##UC-R10
 **Use case Name**: ViewDriverRating  
@@ -167,13 +165,31 @@ UC-R01: RequestRides
 **Participating actor**: rider  
 **Goal**: Rider is able to see some summary rating of the drivers who accepted his offers    
 **Trigger**: Rider chooses the view Driver Rating option  
-**Precondition**: Rider's requests has been accepted by a driver**AND** Rider has signed in **AND** System is online  
+**Precondition**: Rider's requests has been accepted by a driver **AND** Rider has signed in **AND** System is online  
 **Postcondition**: On success, Rider get the summary rating of the drivers who accepted his offers   
 **Basic Flow**:  
 1. The system calculates a summary rating for each drivers who accepted Rider's offers  
 2. The system displays the summary rating 
 **Exception**:  
-1 If there is no contact information of the driver  
-1.1 System displays an error  
-1.2 ContactDriver function exit  
+1 If the driver has never been rated before 
+1.1 System displays a message to show the driver is new  
+
+##UC-R11
+**Use case Name**: RateDriver
+**User Story**: US01.11.01  
+**Test case**: 
+[testRateDriver()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/test/java/ca/ualberta/cs/linkai/beep/RequestsTest.java#L169)  
+**Participating actor**: rider  
+**Goal**: Rider is able to rate a driver for his/her service    
+**Trigger**: Rider chooses the Rating Driver option  
+**Precondition**: The request is complete **AND** Rider has signed in **AND** System is online  
+**Postcondition**: On success, Rider rates a driver for his/her service   
+**Basic Flow**:  
+1. The system promotes Rider to rate the driver of that request  
+2. Rider rates the Driver   
+3. The system upload the rating to server   
+**Exception**:  
+Null  
+
 ***
+
