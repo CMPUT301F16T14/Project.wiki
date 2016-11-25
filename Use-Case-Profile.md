@@ -24,7 +24,7 @@ UC-SI01: SignUp
 
 ##UC-P02  
 **Use case Name**: EditProfile  
-**User Story**: US03.02.01  
+**User Story**: US03.02.01 US03.04.01  
 **Test case**: 
 [testEditProfile()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/test/java/ca/ualberta/cs/linkai/beep/ProfileTest.java#L79)  
 **Participating actor**: User  
@@ -55,3 +55,22 @@ UC-P01: CreateProfile
 1. The system displays the profile details  
 **Exception**:  
 Null  
+
+##UC-P02-01  
+**Use case Name**: EditProfileAboutVehicle  
+**User Story**: US03.04.01  
+**Test case**: 
+[testEditProfileAboutVehicle()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/test/java/ca/ualberta/cs/linkai/beep/ProfileTest.java#L79)  
+**Participating actor**: Driver  
+**Goal**: Driver can provide details about his vehicle in his profile    
+**Trigger**: Diver selects to enter detail about his vehicle   
+**Precondition**: Driver has a profile **AND** Driver has a contact information he/she wants to change **AND** Driver wishes to enter detail about his vehicle **AND** Driver has signed in  **AND** System is online  
+**Postcondition**: The vehicle detail in Driver's profile was edited  
+**Basic Flow**:  
+1. The system prompts the user to submit a detail about his vehicle  
+2. Driver submits a vehicle detail information  
+3. System stores the vehicle detail  
+**Exception**:  
+Same as the exception in the UC03.02.01: EditProfile  
+**Includes**:  
+UC-P01: CreateProfile  
