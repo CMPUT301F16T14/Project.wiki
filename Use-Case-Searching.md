@@ -4,6 +4,8 @@
 **Test case**: 
 [testSearchRequestsByGeo()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/test/java/ca/ualberta/cs/linkai/beep/SearchingTest.java#L36)
 [testSearchRequestsByKeyword()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/test/java/ca/ualberta/cs/linkai/beep/SearchingTest.java#L72)  
+[testSearchRequestsByPricePerKM()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/test/java/ca/ualberta/cs/linkai/beep/SearchingTest.java#L72)   
+[testSearchRequestsByPrice()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/test/java/ca/ualberta/cs/linkai/beep/SearchingTest.java#L72)   
 **Participating actor**: Driver  
 **Goal**: Driver can browse and search for open requests  
 **Trigger**: Driver chooses the search option  
