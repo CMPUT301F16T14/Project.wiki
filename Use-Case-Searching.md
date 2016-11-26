@@ -1,6 +1,6 @@
 ##UC-SE01   
 **Use case Name**: SearchRequests  
-**User Story**: US04.01.01  US04.02.01 US04.04.01  
+**User Story**: US04.01.01  US04.02.01 US 04.03.01 US04.04.01 US 04.05.01  
 **Test case**: 
 [testSearchRequestsByGeo()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/test/java/ca/ualberta/cs/linkai/beep/SearchingTest.java#L36)
 [testSearchRequestsByKeyword()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/test/java/ca/ualberta/cs/linkai/beep/SearchingTest.java#L72)  
@@ -52,4 +52,36 @@ Null
 **Exception**:  
 Null   
 
-   
+##UC-SE01-C  
+**Use case Name**: SearchRequestsByPricePerKM  
+**User Story**: US04.03.01  
+**Test case**: 
+[testSearchRequestsByPricePerKM()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/test/java/ca/ualberta/cs/linkai/beep/SearchingTest.java#L72)   
+**Participating actor**: Driver  
+**Goal**: Driver can filter request searches by price per KM      
+**Trigger**: Driver chooses the searching by price per KM option   
+**Precondition**: Driver wished to search requests by price per KM  **AND** Driver has signed in **AND** System is online  
+**Postcondition**: On success, the requests that meet the price-per-KM-search conditions displayed    
+**Basic Flow**:  
+1. The system prompts the user to submit price-per-KM-search conditions  
+2. Driver submits price-per-KM-search conditions  
+3. System lists requests that meet the price-per-KM-search conditions with its addresses   
+**Exception**:  
+Null   
+
+##UC-SE01-D  
+**Use case Name**: SearchRequestsByPrice  
+**User Story**: US04.03.01  
+**Test case**: 
+[testSearchRequestsByPrice()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/test/java/ca/ualberta/cs/linkai/beep/SearchingTest.java#L72)   
+**Participating actor**: Driver  
+**Goal**: Driver can filter request searches by price      
+**Trigger**: Driver chooses the searching by price option   
+**Precondition**: Driver wished to search requests by price  **AND** Driver has signed in **AND** System is online  
+**Postcondition**: On success, the requests that meet the price-search conditions displayed    
+**Basic Flow**:  
+1. The system prompts the user to submit price-search conditions  
+2. Driver submits price-search conditions  
+3. System lists requests that meet the price-search conditions with its addresses   
+**Exception**:  
+Null  
