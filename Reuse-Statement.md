@@ -18,4 +18,8 @@ Post on: March 1st, 2016
 Reference on: November 22nd, 2016   
 
 
-# Lisence:
+# License:   
+Stack Overflow: Stack Overflow contributions are licensed under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) with the [requirement of attribution](https://stackoverflow.blog/2009/06/attribution-required/). 
+ 
+
+The remaining part of code is under Apache v2.0. See LISENCE page for details.
