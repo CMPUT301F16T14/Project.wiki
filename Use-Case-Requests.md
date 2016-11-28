@@ -161,7 +161,7 @@ Null
 **Use case Name**: ViewDriverRating  
 **User Story**: US01.10.01  
 **Test case**: 
-[testViewDriverRating()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/test/java/ca/ualberta/cs/linkai/beep/RequestsTest.java#L169)  
+[testSummaryRating()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/test/java/ca/ualberta/cs/linkai/beep/RequestsTest.java#L265)  
 **Participating actor**: rider  
 **Goal**: Rider is able to see some summary rating of the drivers who accepted his offers    
 **Trigger**: Rider chooses the view Driver Rating option    
@@ -178,7 +178,7 @@ Null
 **Use case Name**: RateDriver  
 **User Story**: US01.11.01  
 **Test case**: 
-[testRateDriver()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/test/java/ca/ualberta/cs/linkai/beep/RequestsTest.java#L169)  
+[testSummaryRating()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/test/java/ca/ualberta/cs/linkai/beep/RequestsTest.java#L265)  
 **Participating actor**: rider  
 **Goal**: Rider is able to rate a driver for his/her service    
 **Trigger**: Rider chooses the Rating Driver option  
