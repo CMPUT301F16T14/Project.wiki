@@ -22,4 +22,4 @@ Reference on: November 22nd, 2016
 Stack Overflow: Stack Overflow contributions are licensed under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) with the [requirement of attribution](https://stackoverflow.blog/2009/06/attribution-required/). 
  
 
-The remaining part of code is under Apache v2.0. See LISENCE page for details.
+The remaining part of code is under Apache v2.0. See [LICENSE](https://github.com/CMPUT301F16T14/Project/wiki/License) page for details.
