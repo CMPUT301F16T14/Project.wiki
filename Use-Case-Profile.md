@@ -2,7 +2,7 @@
 **Use case Name**: CreateProfile  
 **User Story**: US03.01.01  
 **Test case**: 
-[testCreateProfile()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/test/java/ca/ualberta/cs/linkai/beep/ProfileTest.java#L27)  
+[testCreateProfile()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/test/java/ca/ualberta/cs/linkai/beep/ProfileTest.java#L29)  
 **Participating actor**: User  
 **Goal**: User can create a profile  
 **Trigger**: User first sign up an account  
@@ -26,7 +26,7 @@ UC-SI01: SignUp
 **Use case Name**: EditProfile  
 **User Story**: US03.02.01 US03.04.01  
 **Test case**: 
-[testEditProfile()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/test/java/ca/ualberta/cs/linkai/beep/ProfileTest.java#L79)  
+[testEditProfile()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/test/java/ca/ualberta/cs/linkai/beep/ProfileTest.java#L81)  
 **Participating actor**: User  
 **Goal**: User can edit a profile  
 **Trigger**: User chooses the edit option  
@@ -45,7 +45,7 @@ UC-P01: CreateProfile
 **Use case Name**: ViewProfile  
 **User Story**: US03.03.01  
 **Test case**: 
-[testViewProfile()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/test/java/ca/ualberta/cs/linkai/beep/ProfileTest.java#L127)  
+[testViewProfile()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/test/java/ca/ualberta/cs/linkai/beep/ProfileTest.java#L129)  
 **Participating actor**: User  
 **Goal**: User can view a profile  
 **Trigger**: User chooses a username presented for a thing  
@@ -60,7 +60,7 @@ Null
 **Use case Name**: EditProfileAboutVehicle  
 **User Story**: US03.04.01  
 **Test case**: 
-[testEditProfileAboutVehicle()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/test/java/ca/ualberta/cs/linkai/beep/ProfileTest.java#L79)  
+[testEditProfileAboutVehicle()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/test/java/ca/ualberta/cs/linkai/beep/ProfileTest.java#L163)  
 **Participating actor**: Driver  
 **Goal**: Driver can provide details about his vehicle in his profile    
 **Trigger**: Diver selects to enter detail about his vehicle   
