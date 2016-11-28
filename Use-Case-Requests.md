@@ -142,10 +142,10 @@ UC-R01: RequestRides
 3.2 System returns to step 1  
 
 ##UC-R09
-**Use case Name**: ViewVehicleDetail   
+**Use case Name**: DisplayDriverVehicleDescription   
 **User Story**: US01.09.01  
 **Test case**: 
-[testViewVehicleDetail()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/test/java/ca/ualberta/cs/linkai/beep/RequestsTest.java#L246)  
+[testDisplayDriverVehicleDescription()](https://github.com/CMPUT301F16T14/Project/blob/master/app/src/test/java/ca/ualberta/cs/linkai/beep/RequestsTest.java#L246)  
 **Participating actor**: rider  
 **Goal**: Rider is able to get a description of the driver's vehicle   
 **Trigger**: Rider chooses the vehicle detail option  
